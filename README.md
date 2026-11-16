@@ -1,7 +1,7 @@
 # 🇮🇳 India IPTV Playlist
 
-**Auto-generated:** 2026-11-07 14:28 UTC  
-**Total channels:** 572
+**Auto-generated:** 2026-11-16 10:50 UTC  
+**Total channels:** 557
 
 ---
 
@@ -9,36 +9,36 @@
 
 | Playlist | Channels | File |
 |---|---|---|
-| All India | 572 | [india_iptv.m3u](output/india_iptv.m3u) |
-| Animation | 4 | [india_animation.m3u](output/india_animation.m3u) |
+| All India | 557 | [india_iptv.m3u](output/india_iptv.m3u) |
+| Animation | 3 | [india_animation.m3u](output/india_animation.m3u) |
 | Business | 2 | [india_business.m3u](output/india_business.m3u) |
 | Comedy | 2 | [india_comedy.m3u](output/india_comedy.m3u) |
 | Culture | 4 | [india_culture.m3u](output/india_culture.m3u) |
-| Devotional | 21 | [india_devotional.m3u](output/india_devotional.m3u) |
+| Devotional | 24 | [india_devotional.m3u](output/india_devotional.m3u) |
 | Documentary | 3 | [india_documentary.m3u](output/india_documentary.m3u) |
-| Education | 6 | [india_education.m3u](output/india_education.m3u) |
+| Education | 5 | [india_education.m3u](output/india_education.m3u) |
 | English | 2 | [india_english.m3u](output/india_english.m3u) |
-| Entertainment | 41 | [india_entertainment.m3u](output/india_entertainment.m3u) |
+| Entertainment | 38 | [india_entertainment.m3u](output/india_entertainment.m3u) |
 | Family | 1 | [india_family.m3u](output/india_family.m3u) |
-| General | 72 | [india_general.m3u](output/india_general.m3u) |
-| Infotainment | 12 | [india_infotainment.m3u](output/india_infotainment.m3u) |
-| Kids | 9 | [india_kids.m3u](output/india_kids.m3u) |
+| General | 49 | [india_general.m3u](output/india_general.m3u) |
+| Infotainment | 2 | [india_infotainment.m3u](output/india_infotainment.m3u) |
+| Kids | 5 | [india_kids.m3u](output/india_kids.m3u) |
 | Lifestyle | 4 | [india_lifestyle.m3u](output/india_lifestyle.m3u) |
-| Movies | 33 | [india_movies.m3u](output/india_movies.m3u) |
-| Music | 41 | [india_music.m3u](output/india_music.m3u) |
-| News | 176 | [india_news.m3u](output/india_news.m3u) |
-| Regional - Bengali | 19 | [india_regional_bengali.m3u](output/india_regional_bengali.m3u) |
+| Movies | 31 | [india_movies.m3u](output/india_movies.m3u) |
+| Music | 40 | [india_music.m3u](output/india_music.m3u) |
+| News | 192 | [india_news.m3u](output/india_news.m3u) |
+| Regional - Bengali | 17 | [india_regional_bengali.m3u](output/india_regional_bengali.m3u) |
 | Regional - Bhojpuri | 3 | [india_regional_bhojpuri.m3u](output/india_regional_bhojpuri.m3u) |
-| Regional - Gujarati | 3 | [india_regional_gujarati.m3u](output/india_regional_gujarati.m3u) |
-| Regional - Kannada | 5 | [india_regional_kannada.m3u](output/india_regional_kannada.m3u) |
-| Regional - Malayalam | 9 | [india_regional_malayalam.m3u](output/india_regional_malayalam.m3u) |
+| Regional - Gujarati | 5 | [india_regional_gujarati.m3u](output/india_regional_gujarati.m3u) |
+| Regional - Kannada | 6 | [india_regional_kannada.m3u](output/india_regional_kannada.m3u) |
+| Regional - Malayalam | 10 | [india_regional_malayalam.m3u](output/india_regional_malayalam.m3u) |
 | Regional - Marathi | 5 | [india_regional_marathi.m3u](output/india_regional_marathi.m3u) |
 | Regional - Punjabi | 17 | [india_regional_punjabi.m3u](output/india_regional_punjabi.m3u) |
 | Regional - Tamil | 13 | [india_regional_tamil.m3u](output/india_regional_tamil.m3u) |
-| Regional - Telugu | 15 | [india_regional_telugu.m3u](output/india_regional_telugu.m3u) |
-| Religious | 43 | [india_religious.m3u](output/india_religious.m3u) |
+| Regional - Telugu | 17 | [india_regional_telugu.m3u](output/india_regional_telugu.m3u) |
+| Religious | 51 | [india_religious.m3u](output/india_religious.m3u) |
 | Science | 1 | [india_science.m3u](output/india_science.m3u) |
-| Sports | 5 | [india_sports.m3u](output/india_sports.m3u) |
+| Sports | 4 | [india_sports.m3u](output/india_sports.m3u) |
 | Weather | 1 | [india_weather.m3u](output/india_weather.m3u) |
 
 ---
@@ -47,7 +47,7 @@
 
 1. Push this repo to GitHub.
 2. Your playlist URL is:
-   `https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/output/india_iptv.m3u`
+   `https://raw.githubusercontent.com/Kaif9989/iptv/main/output/india_iptv.m3u`
 3. On the TV open **SS IPTV → Settings → Content → External playlists → Add**.
 4. Enter a name and paste the URL, save, then go back to the main screen.
 5. Alternative: Settings → General → *Get code*, then upload the .m3u from the SS IPTV site's *Edit* page.
@@ -69,7 +69,6 @@ Add the same M3U URL. EPG URLs:
 ### Animation
 
 - Animax Asia India
-- Doraemon
 - Mr Bean Animated
 - WOW Kidz
 
@@ -85,8 +84,8 @@ Add the same M3U URL. EPG URLs:
 
 ### Culture
 
-- DD Bharati
 - Hyder TV
+- JTBS Classic
 - Odisha TV
 - Shiksha TV
 
@@ -94,22 +93,25 @@ Add the same M3U URL. EPG URLs:
 
 - Aastha
 - Aastha Bhajan
+- Aastha Gujarati
 - Aastha HD
 - Aastha Kannada
 - Aastha Prime 1
 - Aastha Tamil
 - Aastha Telugu
 - Bhakthi TV
+- Bhakti Dhara
+- Bhakti Sagar
 - Channel Divya
 - Divya Bhajan
 - Divyavani TV
 - Ishwar Bhakti TV
 - Knock Bhakti
 - Mahaa Bhakti
-- OM TV
 - Peace TV Bangla
 - Peace TV Urdu
 - Sadhna
+- Sadhna TV
 - Sanskar TV
 - Total Bhakti
 - ZB Bhakti
@@ -123,7 +125,6 @@ Add the same M3U URL. EPG URLs:
 ### Education
 
 - BVG
-- DD Kisan
 - Gyandarshan
 - Gyandarshan HD
 - MediBizTV
@@ -143,15 +144,14 @@ Add the same M3U URL. EPG URLs:
 - Cine Jomjomat
 - Colors
 - Colors Cineplex
-- Colors HD
 - Colors Super
 - Dangal 2
 - Darshana TV
 - Desi Channel
 - Friends TV
+- Gangaur TV
 - Hi Dost!
 - KCM India
-- Lok Sabha TV
 - MK Six
 - Mahaa Max
 - Mango (India)
@@ -159,24 +159,22 @@ Add the same M3U URL. EPG URLs:
 - Manoranjan Prime
 - Manoranjan TV
 - Marutam TV
-- NTC TV
 - Namma Bangalore
 - Nepal 1
-- One Paschima
 - Pasand TV
-- Pulari TV
+- Punjab Plus
 - SRK TV
 - Sana TV
 - Shemaroo TV
 - Shemaroo Umang
 - Sony Entertainment Television HD
-- Sony SAB
-- Sooriyan TV
 - Studio Yuva
+- Subin TV
 - Suriya TV
+- Swastik Stories
 - Tarang TV
 - Vissa TV
-- Zee TV HD
+- Zodiak TV
 
 ### Family
 
@@ -184,12 +182,9 @@ Add the same M3U URL. EPG URLs:
 
 ### General
 
-- 5AAB TV
-- Animax
 - Astroscience
 - CCV
 - Calvary TV
-- Channel Y
 - DD Arun Prabha
 - DD Bihar
 - DD Chandana
@@ -199,88 +194,54 @@ Add the same M3U URL. EPG URLs:
 - DD Madhya Pradesh
 - DD Meghalaya
 - DD Rajasthan
-- DD Saptagiri
-- DD Tripura
 - DD Urdu
 - DD Uttar Pradesh
 - DD Uttarakhand
 - Dangal TV
-- Dharshan TV
 - Disha TV
 - Fast1
 - Gaunda Punjab TV
-- Global Punjab
-- HNN 24x7
 - HSTV
-- Harvest TV
-- INH 24x7
-- India TV Aap Ki Adalat
 - Jan TV
-- Jattvibe
 - Jeevan TV
 - Jonack
 - Kaumudy TV
 - MBC TV
 - Makkal TV (576i)
 - Mei Alai TV
-- Metro TV
 - Mh 1 Prime
-- Namdhari
 - Nandighosha TV
 - Network 10
-- Northeast Live
-- PUNJAB TV
-- Power TV
 - Prarthana Life
-- Prarthana TV
 - Pravasi Channel
 - Puthuyugam TV
 - R Plus
 - R Plus Gold
+- Ramdhenu
 - Rang
-- Roja TV
 - Rongeen TV
-- SADA TV
 - Sai TV
-- Salvation TV
-- Samachar Plus
 - Santvani Channel
 - Sarv Dharm Sangam
+- Sharnam TV
 - Shubh TV
-- Shubhsandesh
-- Starnet
 - Taaza TV
 - Tehzeeb TV
 - Thendral TV
 - Total TV Haryana
 - UTV Palakkad
-- VTU
 - Vision (India)
 
 ### Infotainment
 
-- Animal Planet (India)
-- Animal Planet (India) HD
-- Discovery Channel (India)
-- Discovery Channel (India) HD
-- Discovery Science
-- Discovery Turbo (India)
 - Food Food
 - History TV18 HD
-- Investigation Discovery (India)
-- National Geographic (India) HD
-- TLC (India)
-- TLC (India) HD
 
 ### Kids
 
-- Cartoon Network (India)
-- Cartoon Network HD+
 - Chithiram
-- Discovery Kids
 - Epic Kids Digital
 - Green Gold TV
-- Hungama TV
 - The Jungle Book
 - ZB Cartoon
 
@@ -293,7 +254,6 @@ Add the same M3U URL. EPG URLs:
 
 ### Movies
 
-- &pictures HD
 - Alankar TV
 - Asianet Movies
 - B4U Kadak
@@ -301,28 +261,27 @@ Add the same M3U URL. EPG URLs:
 - Bhojpuri Cinema
 - Bollygold
 - ETV Cinema
+- Goldmines
+- Goldmines Movies
+- India Talkies
 - Indywood TV
 - Jalsha Movies
-- Jalsha Movies HD
 - Mahua Play
 - Manoranjan Grand
 - Mastiii
-- Movies Now +
+- Movie Punjab
+- Movies Now HD
 - NH BollyFlix
 - Oscar Movies Bhojpuri
 - Pitaara
-- Raj Digital Plus
 - Shemaroo Josh
 - Shubh Cinema TV
+- Soneri Cinema
 - South Station
-- Star Gold Select
 - Star Maa Movies HD
-- Star Movies (India) HD
-- Star Movies Select HD
 - Studio One +
 - Suriyan TV
 - Thalaa TV
-- The Movie Club
 - The Movie Club +2
 - Tolly TV
 - ZB Cinema
@@ -334,13 +293,12 @@ Add the same M3U URL. EPG URLs:
 - 9X Jalwa
 - 9X Jhakaas
 - 9X Tashan
-- Aaryaa TV
 - B4U Music
 - Balle Balle
 - Balle Balle HD
 - Boogle Bollywood
-- Deewana HD
 - Dhool TV
+- Dhoom Music
 - Epic Music Digital
 - Hindi Hits
 - Insync
@@ -349,7 +307,9 @@ Add the same M3U URL. EPG URLs:
 - Mh 1 Music
 - NH BollyRaga
 - PTC Music
+- Pankh
 - Peppers TV
+- Punjabi Music HD
 - Qello Concerts by Stingray
 - Sana Plus
 - Songdew TV
@@ -361,7 +321,6 @@ Add the same M3U URL. EPG URLs:
 - Stingray Today's K-Pop
 - Tabbar Hits
 - Tarang Music
-- Ultimate TV
 - Vaanavil TV
 - Vision Beats
 - YRF Music
@@ -369,35 +328,35 @@ Add the same M3U URL. EPG URLs:
 - ZB Music
 - Zingabad
 - Zoom (India)
-- Zoom (India) Nepal
 
 ### News
 
 - 10 TV
+- 22Scope News
 - 24 News
 - 4 SiDES TV
 - 9 Plus News
 - 99TV
 - ABP Asmita
 - ABP Ganga
-- ABP Majha
 - ABP News
 - AKD Calcutta News
-- ANB News
 - APN
+- ATN Samachar
 - Aagaaz Times
 - Aaj Ki Khabar
-- Aaj Tak
 - Aaj Tak HD
 - Argus News
 - Ashwaveega News 24x7
 - Asian News
 - Asianet News
+- Asianet Suvarna News
 - Assam Talks
-- Awaaz India TV
+- BHI Channel
+- BIG TV
+- BSTV (India)
+- Bansal News
 - Bharat AtoZ
-- Bharat Express
-- Bharat Update
 - Bharat24
 - CNBC Awaaz
 - CNBC Bajar
@@ -407,14 +366,20 @@ Add the same M3U URL. EPG URLs:
 - CVR News
 - Cnews Bharat
 - DD News
+- DY 365
 - ETV News
 - Ekamra Bharat Odia
 - GS TV
 - GTC News
+- Gem TV
 - Global India
+- Global Punjab
+- Good News Today
 - Guarantee News
 - Gujarat First
+- Gulistan News
 - Hamdard TV
+- Har Khabar
 - Headlines Tripura
 - High News
 - Hindi Khabar
@@ -422,16 +387,20 @@ Add the same M3U URL. EPG URLs:
 - INews
 - India Ahead
 - India Daily Live
+- India News Gujarati
 - India TV
 - India TV Speed News
 - India Today
 - India Voice
+- JK 24x7 News
 - Jai Maharashtra
 - Janta TV
 - Jantantra TV
+- KBP Times
 - Kadak
 - Kairali News
 - Kalinga TV
+- Karnataka News Beat
 - Kashish News
 - Live Times
 - Living India News
@@ -442,14 +411,17 @@ Add the same M3U URL. EPG URLs:
 - Manorama News
 - Mantavya News
 - Mathrubhumi News
+- Media9
 - Mojo TV
 - Moon TV
 - NDTV
 - NDTV 24x7
 - NDTV Good Times
+- NDTV India
 - NDTV Madhya Pradesh Chhattisgarh
 - NDTV Profit
 - NDTV Rajasthan
+- NSC9 News
 - Nation News
 - Naxatra News Hindi
 - News 1st
@@ -458,15 +430,15 @@ Add the same M3U URL. EPG URLs:
 - News Capital Market
 - News Hour
 - News Leader
-- News Live Bangla
+- News Live
 - News Malayalam 24x7
-- News Marathi 24x7
 - News Nation
 - News Only
 - News State MP & CHG
+- News State Maharashtra Goa
 - News State Punjab Haryana Himachal
 - News State UP & UK
-- News Tamil 24x7
+- News TV India
 - News18 Assam North-East
 - News18 Bangla
 - News18 Bihar Jharkhand
@@ -483,21 +455,26 @@ Add the same M3U URL. EPG URLs:
 - News18 Uttar Pradesh Uttarakhand
 - News9Live
 - NewsX World
+- Non Stop Bharat
 - Onkar News
 - Only Bharat
 - Polimer News
 - Power TV (India)
 - Prameya News7
+- Pratham Khabar 24x7
 - Pratidin Time
 - Prime News
 - Prime9 News
+- Prudent Media
 - Pudhari News
+- RT India
 - Raj News Kannada
 - Raj News Malayalam
 - Raj News Telugu
 - Republic Bangla
 - Republic Kannada
-- Republic TV
+- Rozana Spokesman
+- SITI 24x7
 - Sach Bedhadak
 - Sadhna News Madhya Pradesh/Chhattisgarh
 - Sadhna Plus News
@@ -506,8 +483,6 @@ Add the same M3U URL. EPG URLs:
 - Sansad TV 2
 - Sansad TV 2 HD
 - Sathiyam TV
-- Star Bharat (India) HD
-- Sudarshan News
 - Suvarna News SD
 - Swadesh News
 - Swaraj Express SMBC
@@ -519,14 +494,13 @@ Add the same M3U URL. EPG URLs:
 - TV30 India
 - TV45
 - TV5 News
-- TV7 Bharat
-- TV7 National
 - TV9 Bangla
 - TV9 Bharatvarsh
 - TV9 Gujarati
 - TV9 Kannada
 - TV9 Marathi
 - TV9 Telugu
+- The Unmute
 - The Voice TV
 - Times Now Navbharat
 - Times Now Navbharat HD
@@ -553,8 +527,6 @@ Add the same M3U URL. EPG URLs:
 ### Regional - Bengali
 
 - ABP Ananda
-- Aakaash Aath
-- Aamar Bangla
 - Akhon Kolkata
 - Ananda Barta
 - Bangla Jago
@@ -567,10 +539,10 @@ Add the same M3U URL. EPG URLs:
 - Orange Bangla TV
 - Raatdin Bangla
 - Rupasi Bangla
-- Samay Kolkata
 - Sangeet Bangla
-- Star Jalsha HD
-- U Bangla
+- Sonar Bangla
+- Sony Aath
+- Zee Bangla HD
 
 ### Regional - Bhojpuri
 
@@ -581,6 +553,8 @@ Add the same M3U URL. EPG URLs:
 ### Regional - Gujarati
 
 - Colors Gujarati
+- Laxmi TV Gujarati
+- Pradesh24 Gujarati
 - TV13 Gujarati
 - Zee 24 Kalak
 
@@ -589,14 +563,16 @@ Add the same M3U URL. EPG URLs:
 - Colors Kannada HD (1080i)
 - NKR TV Kannada
 - Public TV
+- Raj Musix Kannada
 - Siri Kannada All Time
 - Zee Kannada HD
 
 ### Regional - Malayalam
 
 - Asianet HD
-- DD Malayalam
 - Harvest TV Keralam
+- Kairali TV
+- Kairali We
 - Kerala Vision
 - Mazhavil Manorama
 - Media One
@@ -617,7 +593,7 @@ Add the same M3U URL. EPG URLs:
 - Chardikla Gurbaani TV
 - Chardikla Time TV
 - Chardikla Time TV North America
-- DD Punjabi
+- D5 Channel Punjabi
 - GTC Punjabi
 - GTC Punjabi UK
 - GTC Punjabi US
@@ -629,8 +605,8 @@ Add the same M3U URL. EPG URLs:
 - PTC Simran
 - Punjabi Hits
 - Punjabi Shorts
+- Punjabi TV
 - Wah Punjabi
-- World Punjabi TV
 
 ### Regional - Tamil
 
@@ -642,8 +618,8 @@ Add the same M3U URL. EPG URLs:
 - NH Tamil Gold
 - Polimer TV
 - Puthiya Thalaimurai
-- Raj Musix Tamil
-- Raj TV
+- Puthiya Thalaimurai Express
+- Tamil Janam
 - TamilVision-TV
 - Tamilan TV
 - WOW Kidz Tamil
@@ -651,8 +627,8 @@ Add the same M3U URL. EPG URLs:
 ### Regional - Telugu
 
 - 6 TV Telugu
-- ABN Andhra Jyoti
 - ABN TV India
+- Chhaya Chitram Telugu
 - ETV Beats
 - ETV Comedy
 - ETV Josh
@@ -661,28 +637,32 @@ Add the same M3U URL. EPG URLs:
 - NTV Telugu
 - PMC Telugu
 - Raj Musix Telugu
+- Sakshi TV
 - Star Maa HD
+- Sun Gemini
 - Telugu One
 - WOW Kidz Telugu
 - Zee Telugu HD
 
 ### Religious
 
-- Aadinath TV
 - Aaseervatham TV
 - Adhyatm TV
-- Anandpur Live
+- Amrit Gurbani
+- Anand TV (India)
 - Angel TV
 - Arputhar Yesu TV
 - Awakening TV
-- Bhagyam TV
-- Channel WIN
+- Chintpurni Live
 - Darshan 24
+- Dharm Sandesh
 - Dheeran TV
+- Dukhnivaran Patiala Live
+- FGN Channel
 - Fateh TV
 - GoodNews TV
-- Gospel TV India
-- Hebron TV
+- Grace TV
+- Harvest USA
 - Hope Channel India
 - Hosanna TV
 - Hosanna TV Global
@@ -690,25 +670,31 @@ Add the same M3U URL. EPG URLs:
 - Joy TV
 - Life TV (India)
 - Madha TV
-- Mahotsav TV
 - Mangalmay TV
-- Mercy TV (India)
 - Nambikkai TV
+- Namdhari TV
+- Nanaksar Live
+- Padharo SA
 - Powervision TV
+- Ragni
 - SVBC
-- SVBC 2
 - SVBC 3
 - SVBC 4
+- Saang
 - Sadvidya TV
 - Sairam TV
 - Salvation TV (India)
 - Sankara TV
 - Satsang TV
 - Shalom
+- Shree Hazur Sahibji
 - Shree Sanatan TV
 - Shubhsandesh TV
+- Sindh TV (India)
 - Subhavaartha TV
+- Swastik TV
 - Valam TV
+- Vedic
 - Village TV
 - Zainabia Channel
 
@@ -720,9 +706,8 @@ Add the same M3U URL. EPG URLs:
 
 - DD Sports
 - DD Sports HD
-- Eurosport
-- Eurosport HD
-- Star Sports Select 2 HD
+- Kabaddi 24x7
+- Star Sports 2 Telugu HD
 
 ### Weather
 

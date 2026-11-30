@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T12:01:22.743153+00:00",
-  "total_channels": 578,
+  "generated_at": "2026-11-30T13:10:49.197525+00:00",
+  "total_channels": 628,
   "epg_sources": [
     "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
     "https://www.open-epg.com/files/india1.xml",
@@ -79,15 +79,8 @@
       ]
     },
     "Culture": {
-      "count": 5,
+      "count": 2,
       "channels": [
-        {
-          "name": "DD Bharati",
-          "url": "https://cdn.pishow.tv/ott/live/10/master.m3u8",
-          "logo": "https://i.imgur.com/4tfUIEo.png",
-          "tvg_id": "DDBharati.in@SD",
-          "is_online": true
-        },
         {
           "name": "Hyder TV",
           "url": "https://cdn.live247stream.com/hyder/tv/playlist.m3u8",
@@ -96,30 +89,16 @@
           "is_online": true
         },
         {
-          "name": "JTBS Classic",
-          "url": "https://jtbsclassic.dpdns.org/live.m3u8",
-          "logo": "https://jtbsclassic.dpdns.org/logo.png",
-          "tvg_id": "JTBSClassic.in@Main",
-          "is_online": true
-        },
-        {
           "name": "Odisha TV",
           "url": "https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png?lock=720x540",
           "tvg_id": "OdishaTV.in@SD",
           "is_online": true
-        },
-        {
-          "name": "Shiksha TV",
-          "url": "http://103.89.46.106:8080/hls/shikshatvhd/index.m3u8",
-          "logo": "https://play-lh.googleusercontent.com/1ibQhkMCsnXaI9LOiZH-Iyw8rM8CMVJEZAlbFphWuZApSPIp-eZsjltDlN6rqJzIonQ",
-          "tvg_id": "ShikshaTV.in@SD",
-          "is_online": true
         }
       ]
     },
     "Devotional": {
-      "count": 22,
+      "count": 24,
       "channels": [
         {
           "name": "Aastha HD",
@@ -178,17 +157,17 @@
           "is_online": true
         },
         {
-          "name": "Bhakti Dhara",
-          "url": "https://newsliveindia.com:4433/bhaktidhara/index.m3u8",
-          "logo": "https://papaji.freetvindia.com/media/channels/Bhakti_dhara1.png",
-          "tvg_id": "BhaktiDhara.in@SD",
-          "is_online": true
-        },
-        {
           "name": "Bhakti Play",
           "url": "https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8",
           "logo": "https://bhaktiplay.com/images/icons/logo.png",
           "tvg_id": "BhaktiPlay.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Bhakti Sagar",
+          "url": "https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bhaktisagar.png",
+          "tvg_id": "BhaktiSagar.in@SD",
           "is_online": true
         },
         {
@@ -213,13 +192,6 @@
           "is_online": true
         },
         {
-          "name": "Ishwar Bhakti TV",
-          "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8",
-          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ISHWAR_TV/images/LOGO_HD/image.png",
-          "tvg_id": "IshwarBhaktiTV.in@SD",
-          "is_online": true
-        },
-        {
           "name": "Knock Bhakti",
           "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KnockBhakti.png",
@@ -231,6 +203,27 @@
           "url": "https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8",
           "logo": "https://yt3.googleusercontent.com/OWECRvCVJh-dXU2MTRZhMRIDvFvcWan0YMoWWfXsM5_WEHobQy2QoHQbGr7AZUXzMOByTMAXbg=s900-c-k-c0x00ffffff-no-rj",
           "tvg_id": "MahaaBhakti.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Om Shanti",
+          "url": "https://webcastcdnbkwsu.b-cdn.net/live/godlywood_1/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Om_Shanti.png",
+          "tvg_id": "OmShanti.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "OM TV",
+          "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png",
+          "tvg_id": "OMTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Peace TV Bangla",
+          "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
+          "logo": "https://i.imgur.com/1ztVXUi.png",
+          "tvg_id": "PeaceTVBangla.ae@SD",
           "is_online": true
         },
         {
@@ -370,7 +363,7 @@
       ]
     },
     "Entertainment": {
-      "count": 40,
+      "count": 63,
       "channels": [
         {
           "name": "Alright! TV",
@@ -394,13 +387,6 @@
           "is_online": true
         },
         {
-          "name": "Apna Punjab TV (Canada)",
-          "url": "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8",
-          "logo": "https://i.imgur.com/IM4D8Wz.png",
-          "tvg_id": "ApnaPunjabTV.ca@SD",
-          "is_online": true
-        },
-        {
           "name": "Bollywood Masala",
           "url": "https://lamhas.net/bollywoodmasala/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/bollywoodmasala.png",
@@ -408,10 +394,31 @@
           "is_online": true
         },
         {
+          "name": "CC NET",
+          "url": "https://live.skystream.in/live/ccnet7082/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/q5iULjQ59LU1X_ExM6aKYQk64fouGbzBtdKTgNSgO8sHdGfTcgcbIaunns9pATnwu2ttBpAm-DftDzV6u-ClJg8",
+          "tvg_id": "CCNET.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Cine Jomjomat",
           "url": "https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Cine_Jomjomat.png",
           "tvg_id": "CineJomjomat.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Citi Channel Online",
+          "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+          "logo": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
+          "tvg_id": "CitiChannelOnline.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "City Channel HD",
+          "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/jVbypmZKBHnQD2xcN_p_6CitA-oxAzm_iU5HePN8mmAppOwH5BJaV5taGNdbsIpUyqM",
+          "tvg_id": "CityChannelHD.in@SD",
           "is_online": true
         },
         {
@@ -464,10 +471,31 @@
           "is_online": true
         },
         {
-          "name": "Friends TV",
-          "url": "https://server.playontv.in/friendstv/index.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Friends_TV.png",
-          "tvg_id": "FriendsTV.in@SD",
+          "name": "Drishya TV",
+          "url": "https://live.skystream.in/live/drishya5060/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw",
+          "tvg_id": "DrishyaTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Drisya TV",
+          "url": "https://live.skystream.in/live/drishyakarunagapally/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/8O2ugQ2n4Y3Mt8j4sfTd52RizgIJwbu7U1mtF3Fk1hDbXc3yIGgvFqriLoO2InOX0ajgwaITdnGJV_w6HRac0Q",
+          "tvg_id": "DrisyaTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Epic Bharat Digital",
+          "url": "https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8",
+          "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BW6T.png?lock=720x540",
+          "tvg_id": "EpicBharat.in@Digital",
+          "is_online": true
+        },
+        {
+          "name": "Epic TV Digital",
+          "url": "https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_EPIC/images/LOGO_HD/image.png",
+          "tvg_id": "EpicTV.in@Digital",
           "is_online": true
         },
         {
@@ -492,10 +520,38 @@
           "is_online": true
         },
         {
+          "name": "KCN Kasargod",
+          "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480",
+          "tvg_id": "KCNKasargod.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Mahaa Max",
           "url": "https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8",
           "logo": "https://objectstorage.ap-mumbai-1.oraclecloud.com/p/7Eg7LPw1gBcncVDrfwf__7yyrg13awaU6DmMk4gutavGYZgoAuAziv8e0aSEdU4G/n/bmaqqlwez184/b/GTPL_CHANNEL_LOGO/o/gtpl/MAHAA+MAX+LOGO.png",
           "tvg_id": "MahaaMax.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Malabar Channel Live",
+          "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8",
+          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+          "tvg_id": "MalabarChannelLive.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Malabar Plus",
+          "url": "http://cloud.logichost.in:1935/live/mplus/index.m3u8",
+          "logo": "https://i.ibb.co/p6kf0FfH/1000151556.png",
+          "tvg_id": "MalabarPlus.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Malappuram Cable Vision",
+          "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
+          "logo": "https://cdn.aptoide.com/imgs/f/c/d/fcdcdfe7f3ced7623f252e9ea0080374_icon.png",
+          "tvg_id": "MalappuramCableVision.in@SD",
           "is_online": true
         },
         {
@@ -527,10 +583,24 @@
           "is_online": true
         },
         {
+          "name": "Marutam TV",
+          "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
+          "logo": "https://i.imgur.com/cFNw4Af.png",
+          "tvg_id": "MarutamTV.in@SD",
+          "is_online": true
+        },
+        {
           "name": "MK Six",
           "url": "https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/MK_Six.png",
           "tvg_id": "MKSix.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "N Vision",
+          "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
+          "logo": "https://livetv.ashokadigital.net/upload/logo/1739890627_WhatsApp_Image_2025-02-18_at_8.25.19_PM__1_-removebg-preview.png",
+          "tvg_id": "NVision.in@SD",
           "is_online": true
         },
         {
@@ -548,10 +618,31 @@
           "is_online": true
         },
         {
+          "name": "Network Payyanur",
+          "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/xIfTwT6zDR2ZIXzHQww22f4pf6uahuDe_f0qexCJfKgvf4QD34g-RPAEPj5BVW6HjCldWcO9d8af93mDZAX0",
+          "tvg_id": "NetworkPayyanur.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "NM Media Channel HD",
+          "url": "https://live.skystream.in/live/newmedia2924/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/bS6HNpsLqv-Irw64TaPYqk3o8AlMiA96GJjD8qUfIzgtoeC23CCLrGW5iReGh1jMlP7djBZhxsJ_2wFLWpHB",
+          "tvg_id": "NMMediaChannelHD.in@SD",
+          "is_online": true
+        },
+        {
           "name": "NTC TV",
           "url": "https://galaxyott.live/hls/ntv.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ntvtamil.png",
           "tvg_id": "NTCTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Oli TV (India)",
+          "url": "https://hlslive.olidigital.in/olitv/olitv/index.m3u8",
+          "logo": "https://i.ibb.co/XfvTQyJn/main-removebg-preview.png",
+          "tvg_id": "OliTV.in@SD",
           "is_online": true
         },
         {
@@ -566,6 +657,13 @@
           "url": "https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002NFYY1.png?lock=720x540",
           "tvg_id": "PasandTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Pulari TV",
+          "url": "https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8",
+          "logo": "https://i.imgur.com/v5urG30.png",
+          "tvg_id": "PulariTV.in@SD",
           "is_online": true
         },
         {
@@ -594,6 +692,13 @@
           "url": "http://38.96.178.205/SONYHD/index.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540",
           "tvg_id": "SonyEntertainmentTelevision.in@HD",
+          "is_online": true
+        },
+        {
+          "name": "South Vision",
+          "url": "https://live.skystream.in/live/southvsnklm/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/R8Z8juih4xjZthHZeKnFqJTLFmf-GZfRLvcVHdeX7VNw568mvI6mES5LVbvTlPOSO8qoAjDE01fGy93XKkliyg=w512-h512",
+          "tvg_id": "SouthVision.in@SD",
           "is_online": true
         },
         {
@@ -632,6 +737,13 @@
           "is_online": true
         },
         {
+          "name": "Swantham",
+          "url": "http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8",
+          "logo": "https://i.imgur.com/ye6v4GP.png",
+          "tvg_id": "Swantham.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Swastik Stories",
           "url": "https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Swastik_Stories.png",
@@ -646,10 +758,52 @@
           "is_online": true
         },
         {
+          "name": "Thanima",
+          "url": "https://live.skystream.in/live/thanimatvtvm/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/cEXeXLHYTRthQoC8y_7SIr5hWU1gVpuRUc139KMbm-HqdllHs1IYig3voRgXrxG5XmELu95FBhLMEqyjNljHgog",
+          "tvg_id": "Thanima.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Thanthi One",
+          "url": "https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8",
+          "logo": "https://dtil.tmsimg.com/assets/s158791_ld_h15_aa.png?lock=720x540",
+          "tvg_id": "ThanthiOne.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "UTV HD 24x7 (1080i)",
+          "url": "https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8",
+          "logo": "https://i.ibb.co/BVR60w26/utv-hd-24x7.jpg",
+          "tvg_id": "UTVHD24x7.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Vanitha TV",
+          "url": "https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Vanitha.png",
+          "tvg_id": "VanithaTV.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Vissa TV",
           "url": "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VISSA_TV/images/LOGO_HD/image.png",
           "tvg_id": "VissaTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Wayanad Vision Plus",
+          "url": "https://online.wayanadvision.in/hls/streaming1.m3u8",
+          "logo": "https://i.ibb.co/zTZk83Z3/wayand-vision-plus.jpg",
+          "tvg_id": "WayanadVisionPlus.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Zodiak TV",
+          "url": "https://ranacable.duckdns.org/ZodiakTv/index.m3u8",
+          "logo": "https://i.imgur.com/gE166hZ.jpeg",
+          "tvg_id": "ZodiakTV.in@SD",
           "is_online": true
         }
       ]
@@ -667,7 +821,7 @@
       ]
     },
     "General": {
-      "count": 49,
+      "count": 51,
       "channels": [
         {
           "name": "Apna Punjab TV (India)",
@@ -688,6 +842,13 @@
           "url": "https://5dd3981940faa.streamlock.net/calvarytv/calvarytv/playlist.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Calvary.png",
           "tvg_id": "CalvaryTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "CCV",
+          "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
+          "logo": "https://i.imgur.com/4ss0KfA.png",
+          "tvg_id": "CCV.in@SD",
           "is_online": true
         },
         {
@@ -719,10 +880,24 @@
           "is_online": true
         },
         {
+          "name": "DD Chhattisgarh",
+          "url": "https://cdn.pishow.tv/ott/live/15/master.m3u8",
+          "logo": "https://i.imgur.com/zBg6Iuv.png",
+          "tvg_id": "DDChhattisgarh.in@SD",
+          "is_online": true
+        },
+        {
           "name": "DD Jharkhand",
           "url": "https://cdn.pishow.tv/ott/live/1617/master.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s142787_ld_h15_aa.png?lock=720x540",
           "tvg_id": "DDJharkhand.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "DD Kashir",
+          "url": "https://cdn.pishow.tv/ott/live/16/master.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_KASHIR/images/LOGO_HD/image.png",
+          "tvg_id": "DDKashir.in@SD",
           "is_online": true
         },
         {
@@ -761,13 +936,6 @@
           "is_online": true
         },
         {
-          "name": "DD Uttar Pradesh",
-          "url": "https://cdn.pishow.tv/ott/live/36/master.m3u8",
-          "logo": "https://dtil.tmsimg.com/assets/s142807_ld_h9_ab.png?lock=720x540",
-          "tvg_id": "DDUttarPradesh.in@SD",
-          "is_online": true
-        },
-        {
           "name": "DD Uttarakhand",
           "url": "https://cdn.pishow.tv/ott/live/17/master.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s142809_ld_h15_aa.png?lock=720x540",
@@ -793,13 +961,6 @@
           "url": "http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8",
           "logo": "https://i.imgur.com/ArRZRM3.png",
           "tvg_id": "GaundaPunjabTV.ca@SD",
-          "is_online": true
-        },
-        {
-          "name": "HSTV",
-          "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-          "logo": "https://ibb.co/Ng5nkX6F",
-          "tvg_id": "HSTV.in@SD",
           "is_online": true
         },
         {
@@ -936,10 +1097,10 @@
           "is_online": true
         },
         {
-          "name": "Rongeen TV",
-          "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Rongeen_TV.png",
-          "tvg_id": "RongeenTV.in@SD",
+          "name": "Sai TV",
+          "url": "https://cdn.pishow.tv/ott/live/1235/master.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAI_TV/images/LOGO_HD/image.png",
+          "tvg_id": "SaiTV.in@SD",
           "is_online": true
         },
         {
@@ -971,17 +1132,17 @@
           "is_online": true
         },
         {
-          "name": "Taaza TV",
-          "url": "https://live.we2live.in/taazatv/live/playlist.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Taaza_TV.png",
-          "tvg_id": "TaazaTV.in@SD",
-          "is_online": true
-        },
-        {
           "name": "Tehzeeb TV",
           "url": "https://cdn.pishow.tv/ott/live/239/master.m3u8",
           "logo": "https://i.imgur.com/PCVOdup.png",
           "tvg_id": "TehzeebTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Thendral TV",
+          "url": "https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8",
+          "logo": "https://i.imgur.com/kQK80gB.png",
+          "tvg_id": "ThendralTV.in@SD",
           "is_online": true
         },
         {
@@ -1011,6 +1172,13 @@
           "logo": "https://i.imgur.com/YozqNL3.jpg",
           "tvg_id": "Vision.in@SD",
           "is_online": true
+        },
+        {
+          "name": "Wayanad Vision",
+          "url": "https://online.wayanadvision.in/hls/wayanadvision.m3u8",
+          "logo": "https://i.imgur.com/yF2C4Dt.png",
+          "tvg_id": "WayanadVision.in@SD",
+          "is_online": true
         }
       ]
     },
@@ -1034,15 +1202,8 @@
       ]
     },
     "Kids": {
-      "count": 5,
+      "count": 4,
       "channels": [
-        {
-          "name": "Chithiram",
-          "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
-          "logo": "https://i.imgur.com/xv9cWSh.png",
-          "tvg_id": "Chithiram.in@SD",
-          "is_online": true
-        },
         {
           "name": "Epic Kids Digital",
           "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8",
@@ -1114,7 +1275,7 @@
       ]
     },
     "Movies": {
-      "count": 33,
+      "count": 32,
       "channels": [
         {
           "name": "Alankar TV",
@@ -1132,14 +1293,14 @@
         },
         {
           "name": "B4U Kadak",
-          "url": "https://amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv/playlist.m3u8",
+          "url": "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540",
           "tvg_id": "B4UKadak.in@SD",
           "is_online": true
         },
         {
           "name": "B4U Movies",
-          "url": "https://amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv/playlist.m3u8",
+          "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
           "logo": "https://i.imgur.com/M9kMFJl.png",
           "tvg_id": "B4UMovies.in@India",
           "is_online": true
@@ -1170,13 +1331,6 @@
           "url": "https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540",
           "tvg_id": "ETVCinema.in@HD",
-          "is_online": true
-        },
-        {
-          "name": "India Talkies",
-          "url": "https://samitaorigin.tangotv.in/INDIATALKIES/SAMITAORIGIN/index.m3u8",
-          "logo": "https://papaji.freetvindia.com/media/FreeTV_India_Talkies.png",
-          "tvg_id": "IndiaTalkies.in@SD",
           "is_online": true
         },
         {
@@ -1341,16 +1495,16 @@
           "is_online": true
         },
         {
-          "name": "ZB Cinema",
-          "url": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png",
-          "tvg_id": "ZBCinema.in@HD",
+          "name": "Wayanad Vision Movies",
+          "url": "https://online.wayanadvision.in/hls/wvmovies.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/UxJ6sG6LdpaAXZOvR8EJyYa9PVx3gZWzetMe6MKHeguGSyyDHBDzKX5gN6Z75cQCni609w3YyuLSlE5qWPhG-Q",
+          "tvg_id": "WayanadVisionMovies.in@SD",
           "is_online": true
         }
       ]
     },
     "Music": {
-      "count": 43,
+      "count": 39,
       "channels": [
         {
           "name": "7S Music",
@@ -1388,15 +1542,15 @@
           "is_online": true
         },
         {
-          "name": "Aaryaa TV",
-          "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png",
-          "tvg_id": "AaryaaTV.in@SD",
+          "name": "9XM",
+          "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png",
+          "tvg_id": "9XM.in@SD",
           "is_online": true
         },
         {
           "name": "B4U Music",
-          "url": "https://amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv/720p/index.m3u8",
+          "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540",
           "tvg_id": "B4UMusic.in@India",
           "is_online": true
@@ -1476,13 +1630,6 @@
           "url": "https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ISAI_ARUVI/images/LOGO_HD/image.png",
           "tvg_id": "IsaiAruvi.in@SD",
-          "is_online": true
-        },
-        {
-          "name": "Kalika TV",
-          "url": "http://server.applelive.in/kalikatv/kalikatv.m3u8",
-          "logo": "https://i.imgur.com/XWXFoJA.png",
-          "tvg_id": "KalikaTV.in@SD",
           "is_online": true
         },
         {
@@ -1591,13 +1738,6 @@
           "is_online": true
         },
         {
-          "name": "Tabbar Hits",
-          "url": "https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8",
-          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TABBAR_HITS/images/LOGO_HD/image.png",
-          "tvg_id": "TabbarHits.in@SD",
-          "is_online": true
-        },
-        {
           "name": "Tarang Music",
           "url": "https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8",
           "logo": "https://i.imgur.com/oSm8zFD.png",
@@ -1633,20 +1773,6 @@
           "is_online": true
         },
         {
-          "name": "ZB Music",
-          "url": "https://server.zillarbarta.com/zbmusic/index.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbmusic.png",
-          "tvg_id": "ZBMusic.in@HD",
-          "is_online": true
-        },
-        {
-          "name": "Zingabad",
-          "url": "https://stream.ottlive.co.in/zingabad/index.m3u8",
-          "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/zingabad.png",
-          "tvg_id": "Zingabad.in@SD",
-          "is_online": true
-        },
-        {
           "name": "Zoom (India)",
           "url": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png",
@@ -1656,7 +1782,7 @@
       ]
     },
     "News": {
-      "count": 197,
+      "count": 216,
       "channels": [
         {
           "name": "9 Plus News",
@@ -1684,6 +1810,13 @@
           "url": "https://cdn.pishow.tv/ott/live/1211/master.m3u8",
           "logo": "https://i.imgur.com/dZA4gel.png",
           "tvg_id": "99TV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Aaj Ki Khabar",
+          "url": "https://stream.ottlive.co.in/aajkikhabar/index.m3u8",
+          "logo": "https://m.media-amazon.com/images/I/71q8sOMPwHL.png",
+          "tvg_id": "AajKiKhabar.in@SD",
           "is_online": true
         },
         {
@@ -1729,6 +1862,13 @@
           "is_online": true
         },
         {
+          "name": "AJ Net News",
+          "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+          "logo": "https://i.imgur.com/DT9VB1Q.png",
+          "tvg_id": "AJNetNews.in@SD",
+          "is_online": true
+        },
+        {
           "name": "AKD Calcutta News",
           "url": "https://live.legitpro.co.in/cnnnews/index.m3u8",
           "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png",
@@ -1736,10 +1876,10 @@
           "is_online": true
         },
         {
-          "name": "Anjali TV",
-          "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
-          "logo": "https://play-lh.googleusercontent.com/VWNeFRQ9uppvZmcO_qVulTHYC8hXd92d3D9Yqbx_UrlTl4trL9AxwmqCrsXmGfN8VS9A_T185BwdVY5O-TTQly4=w1200",
-          "tvg_id": "AnjaliTV.in@SD",
+          "name": "ANB News",
+          "url": "https://stream.ottlive.co.in/anb/index.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANB_NEWS/images/LOGO_HD/image.png",
+          "tvg_id": "ANBNews.in@SD",
           "is_online": true
         },
         {
@@ -1754,13 +1894,6 @@
           "url": "https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ARGUS/images/LOGO_HD/image.png",
           "tvg_id": "ArgusNews.in@SD",
-          "is_online": true
-        },
-        {
-          "name": "Ashwaveega News 24x7",
-          "url": "https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ashwaveega_News_24x7.png",
-          "tvg_id": "AshwaveegaNews24x7.in@SD",
           "is_online": true
         },
         {
@@ -1792,13 +1925,6 @@
           "is_online": true
         },
         {
-          "name": "ATN Samachar",
-          "url": "https://newsliveindia.com:4433/atn/index.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ATN_Samachar.png",
-          "tvg_id": "ATNSamachar.in@SD",
-          "is_online": true
-        },
-        {
           "name": "Bansal News",
           "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BANSAL_NEWS/images/LOGO_HD/image.png",
@@ -1817,6 +1943,13 @@
           "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_AtoZ.png",
           "tvg_id": "BharatAtoZ.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Bharat Express",
+          "url": "https://stream.ottlive.co.in/bharatexpress/index.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_EXPRESS/images/LOGO_HD/image.png",
+          "tvg_id": "BharatExpress.in@SD",
           "is_online": true
         },
         {
@@ -1883,13 +2016,6 @@
           "is_online": true
         },
         {
-          "name": "Cnews Bharat",
-          "url": "https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/C_News_Bharat.png",
-          "tvg_id": "CnewsBharat.in@SD",
-          "is_online": true
-        },
-        {
           "name": "CNN News 18",
           "url": "https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540",
@@ -1897,10 +2023,31 @@
           "is_online": true
         },
         {
+          "name": "CVR News",
+          "url": "https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CVR_NEWS/images/LOGO_HD/LOGO_HD_image.png",
+          "tvg_id": "CVRNews.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Daily Post TV",
           "url": "https://stream.ottlive.co.in/dailypost/index.m3u8",
           "logo": "https://papaji.freetvindia.com/media/Daily_post.png",
           "tvg_id": "DailyPostTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "DD News",
+          "url": "https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8",
+          "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20News%20HD.png",
+          "tvg_id": "DDNews.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Drisya News Pala",
+          "url": "https://live.skystream.in/live/DrisyaPala2924/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/9HetsKoBEAixDgC6P9kKuy7EqiPmd2wUewuaD0-DuDbBxrHmQPTGIsc6DtZd5nmj5pod-mHLlIWJMOFlsC0XPWA",
+          "tvg_id": "DrisyaNewsPala.in@SD",
           "is_online": true
         },
         {
@@ -1981,6 +2128,13 @@
           "is_online": true
         },
         {
+          "name": "Gujarat First",
+          "url": "https://live1.ottlive.co.in/gujaratfirst/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png",
+          "tvg_id": "GujaratFirst.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Gulistan News",
           "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s143097_ld_h15_aa.png?lock=720x540",
@@ -2034,6 +2188,13 @@
           "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_IBC24/images/LOGO_HD/image.png",
           "tvg_id": "IBC24.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "IN 24 News",
+          "url": "https://stream.ottlive.co.in/in24news/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/in24news.png",
+          "tvg_id": "IN24News.in@SD",
           "is_online": true
         },
         {
@@ -2164,7 +2325,7 @@
         },
         {
           "name": "Karnataka News Beat",
-          "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d0f1a078-3293-4f87-80ac-34cff3279b0d/index.m3u8",
+          "url": "https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/newsbeatkarnataka.png",
           "tvg_id": "KarnatakaNewsBeat.in@SD",
           "is_online": true
@@ -2174,13 +2335,6 @@
           "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/kbcnews.png",
           "tvg_id": "KBCNews.in@SD",
-          "is_online": true
-        },
-        {
-          "name": "KBP Times",
-          "url": "https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png",
-          "tvg_id": "KBPTimes.in@SD",
           "is_online": true
         },
         {
@@ -2226,6 +2380,13 @@
           "is_online": true
         },
         {
+          "name": "Mahua Khabar",
+          "url": "https://cdn.ottlive.co.in/mahuakhabar/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/mahuakhabar.png",
+          "tvg_id": "MahuaKhabar.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Manorama News",
           "url": "https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8",
           "logo": "https://i.imgur.com/adjRrVx.png",
@@ -2251,6 +2412,20 @@
           "url": "https://media9news.akamaized.net/media9/hls/media9tv.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png",
           "tvg_id": "Media9.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Media Today News HD",
+          "url": "https://live.skystream.in/live/mediatday/index.m3u8",
+          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8NN2CHm8hxb4cvs3MVWnHwk7bPKROjAgKhSBAH1b2CZo9Aw-eyXS_KgY&s=10",
+          "tvg_id": "MediaTodayNewsHD.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Media Vision Live TV",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8",
+          "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif",
+          "tvg_id": "MediaVisionLiveTV.in@SD",
           "is_online": true
         },
         {
@@ -2338,6 +2513,13 @@
           "is_online": true
         },
         {
+          "name": "NE Bharat24",
+          "url": "https://stream.ottlive.co.in/nebharat24/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NE_Bharat24.png",
+          "tvg_id": "NEBharat24.in@SD",
+          "is_online": true
+        },
+        {
           "name": "News 1st",
           "url": "https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s143587_ld_h15_aa.png?lock=720x540",
@@ -2422,6 +2604,13 @@
           "is_online": true
         },
         {
+          "name": "News18 Odia",
+          "url": "https://n18syndication.akamaized.net/bpk-tv/News18_Odia_NW18_MOB/output01/master.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ODIA/images/LOGO_HD/image.png",
+          "tvg_id": "News18Odia.in@SD",
+          "is_online": true
+        },
+        {
           "name": "News18 Punjab/Haryana/Himachal",
           "url": "https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/master.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA/images/LOGO_HD/image.png",
@@ -2457,17 +2646,31 @@
           "is_online": true
         },
         {
-          "name": "News Capital Gujarat",
-          "url": "https://newscapital.com/hls/main4/stream.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapital_Gujarat.png",
-          "tvg_id": "NewsCapitalGujarat.in@SD",
+          "name": "News 21",
+          "url": "https://stream.ottlive.co.in/news21/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/News_21.png",
+          "tvg_id": "News21.in@SD",
           "is_online": true
         },
         {
-          "name": "News Capital Market",
-          "url": "https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapitalMarket.png",
-          "tvg_id": "NewsCapitalMarket.in@SD",
+          "name": "News Adda",
+          "url": "https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8",
+          "logo": "https://yt3.googleusercontent.com/P0cbg1fLI_EaEjNvXmZFVY12temn0DLW9Ii-8WUHuYlqFVpzGJBI_ITGHdHRmdmpeJSIpjrmPKw=s900-c-k-c0x00ffffff-no-rj",
+          "tvg_id": "NewsAdda.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "News Hour",
+          "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/b83af98cdfd7d995b46178788a835bff.png",
+          "tvg_id": "NewsHour.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "News India 24x7",
+          "url": "https://cdn.pishow.tv/ott/live/273/master.m3u8",
+          "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002N1TXH.png?lock=720x540",
+          "tvg_id": "NewsIndia24x7.in@SD",
           "is_online": true
         },
         {
@@ -2482,6 +2685,13 @@
           "url": "https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVE24X7/index.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_LIVE/images/LOGO_HD/image.png",
           "tvg_id": "NewsLive.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "News Live Bangla",
+          "url": "https://cdn.pishow.tv/ott/live/10003/master.m3u8",
+          "logo": "https://papaji.freetvindia.com/media/News_Live_Bangla.png",
+          "tvg_id": "NewsLiveBangla.in@SD",
           "is_online": true
         },
         {
@@ -2569,6 +2779,13 @@
           "is_online": true
         },
         {
+          "name": "NK TV 24x7",
+          "url": "https://stream.ottlive.co.in/nktv/index.m3u8",
+          "logo": "https://www.nktv.in/wp-content/uploads/2023/01/NEW-LOGO-NEW.png",
+          "tvg_id": "NKTV24x7.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Non Stop Bharat",
           "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
           "logo": "https://www.lyngsat.com/logo/tv/nn/nonstop-bharat-in.png",
@@ -2583,10 +2800,10 @@
           "is_online": true
         },
         {
-          "name": "Onkar News",
-          "url": "https://stream.ottlive.co.in/onkarnews/index.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/onkarnews.png",
-          "tvg_id": "OnkarNews.in@SD",
+          "name": "Only Bharat",
+          "url": "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AMV_NETWORK/images/LOGO_HD/image.png",
+          "tvg_id": "OnlyBharat.in@SD",
           "is_online": true
         },
         {
@@ -2632,6 +2849,13 @@
           "is_online": true
         },
         {
+          "name": "Prime9 News",
+          "url": "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Prime_9_News.png",
+          "tvg_id": "Prime9News.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Prime News",
           "url": "https://stream.ottlive.co.in/primenews/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Prime_News.png",
@@ -2639,17 +2863,17 @@
           "is_online": true
         },
         {
-          "name": "Prudent Media",
-          "url": "https://prudentmcdn.rixcast.com/prudentm.m3u8",
-          "logo": "https://i.imgur.com/DG0x4UD.png",
-          "tvg_id": "PrudentMedia.in@SD",
-          "is_online": true
-        },
-        {
           "name": "Pudhari News",
           "url": "https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUDHARI_NEWS/images/LOGO_HD/image.png",
           "tvg_id": "PudhariNews.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Pulse 24",
+          "url": "https://stream.ottlive.co.in/pulse24news/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png",
+          "tvg_id": "Pulse24.in@SD",
           "is_online": true
         },
         {
@@ -2688,6 +2912,13 @@
           "is_online": true
         },
         {
+          "name": "Republic TV",
+          "url": "https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8",
+          "logo": "https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png?lock=720x540",
+          "tvg_id": "RepublicTV.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Rozana Spokesman",
           "url": "https://live1.ottlive.co.in/spokesman/spokesman/index.m3u8",
           "logo": "https://www.rozanaspokesman.in/images/logospokesman.png",
@@ -2709,10 +2940,10 @@
           "is_online": true
         },
         {
-          "name": "Sadhna Plus News",
-          "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sadhna_News_Plus.png",
-          "tvg_id": "SadhnaPlusNews.in@SD",
+          "name": "Sadhna News Madhya Pradesh/Chhattisgarh",
+          "url": "https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8",
+          "logo": "https://i.imgur.com/799WMit.png",
+          "tvg_id": "SadhnaNewsMadhyaPradeshChhattisgarh.in@SD",
           "is_online": true
         },
         {
@@ -2762,20 +2993,6 @@
           "url": "https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s143765_ld_h15_aa.png?lock=720x540",
           "tvg_id": "SathiyamTV.in@SD",
-          "is_online": true
-        },
-        {
-          "name": "SITI 24x7",
-          "url": "https://www.schannels.in/SITI24X7_1/index.m3u8",
-          "logo": "https://yt3.googleusercontent.com/cSsxzVa-2j7DQ7ZLaRSS5oV4RVtkfiwIZoccMKSyitWXf5g1UyYcwavRI2rr-9JaBO52e_6T=s176-c-k-c0x00ffffff-no-rj-mo",
-          "tvg_id": "SITI24x7.in@SD",
-          "is_online": true
-        },
-        {
-          "name": "Sudarshan News",
-          "url": "https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8",
-          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS/images/LOGO_HD/image.png",
-          "tvg_id": "SudarshanNews.in@SD",
           "is_online": true
         },
         {
@@ -2849,17 +3066,17 @@
           "is_online": true
         },
         {
-          "name": "TTN24",
-          "url": "https://stream.joytvindia.com/stream/hls/ttn24/index.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TTN24.png",
-          "tvg_id": "TTN24.in@SD",
-          "is_online": true
-        },
-        {
           "name": "TV5 News",
           "url": "https://cdn.pishow.tv/ott/live/387/master.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV5_TELUGU/images/LOGO_HD/image.png",
           "tvg_id": "TV5News.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "TV7 Bharat",
+          "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8",
+          "logo": "https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg",
+          "tvg_id": "TV7Bharat.in@SD",
           "is_online": true
         },
         {
@@ -2912,6 +3129,13 @@
           "is_online": true
         },
         {
+          "name": "TV27 News",
+          "url": "https://stream.ottlive.co.in/tv27/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png",
+          "tvg_id": "TV27News.in@SD",
+          "is_online": true
+        },
+        {
           "name": "TV30 India",
           "url": "https://stream.tv30bharat.com/hls/shree/bhattji.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TV30India.png",
@@ -2919,17 +3143,17 @@
           "is_online": true
         },
         {
-          "name": "TV45",
-          "url": "https://server.livelegitpro.in/bnews24/bnews24/video.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png",
-          "tvg_id": "TV45.in@SD",
-          "is_online": true
-        },
-        {
           "name": "TV Punjab",
           "url": "https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8",
           "logo": "https://en.tvpunjab.com/storage/2022/03/logo-2022.png",
           "tvg_id": "TVPunjab.ca@SD",
+          "is_online": true
+        },
+        {
+          "name": "TVN News",
+          "url": "https://cdn.pishow.tv/ott/live/10010/master.m3u8",
+          "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg",
+          "tvg_id": "TVNNews.in@SD",
           "is_online": true
         },
         {
@@ -2947,6 +3171,27 @@
           "is_online": true
         },
         {
+          "name": "Vande Bharat News",
+          "url": "https://stream.ottlive.co.in/vandebharatnews/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Bharat.png",
+          "tvg_id": "VandeBharatNews.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "VBC News",
+          "url": "https://live.skystream.in/live/vbcthdpza/index.m3u8",
+          "logo": "https://i.imgur.com/SvXCjha.png",
+          "tvg_id": "VBCNews.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Velicham TV",
+          "url": "https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8",
+          "logo": "https://upload.wikimedia.org/wikipedia/en/e/e4/Logo_of_Velicham_TV.png",
+          "tvg_id": "VelichamTV.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Vistaar News",
           "url": "https://stream.ottlive.co.in/vistaartv/index.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VISTAAR_NEWS/images/LOGO_HD/image.png",
@@ -2958,6 +3203,13 @@
           "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/index.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VTV_GUJARATI/images/LOGO_HD/image.png",
           "tvg_id": "VTVNews.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Zee 24 Ghanta",
+          "url": "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8",
+          "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022KGXP.png?lock=720x540",
+          "tvg_id": "Zee24Ghanta.in@SD",
           "is_online": true
         },
         {
@@ -3036,11 +3288,18 @@
           "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002317GQ.png?lock=720x540",
           "tvg_id": "ZeeUttarPradeshUttarakhand.in@SD",
           "is_online": true
+        },
+        {
+          "name": "ZillarBarta News",
+          "url": "https://server.zillarbarta.com/zillarbarta/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png",
+          "tvg_id": "ZillarBartaNews.in@HD",
+          "is_online": true
         }
       ]
     },
     "Regional - Bengali": {
-      "count": 15,
+      "count": 19,
       "channels": [
         {
           "name": "Aakaash Aath",
@@ -3057,6 +3316,13 @@
           "is_online": true
         },
         {
+          "name": "Akhon Kolkata",
+          "url": "https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png",
+          "tvg_id": "AkhonKolkata.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Ananda Barta",
           "url": "https://account19.livebox.co.in/Anandabarta2hls/live.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Anand_Barta.png",
@@ -3068,6 +3334,13 @@
           "url": "https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png",
           "tvg_id": "BanglaJago.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "CTVN AKD Plus",
+          "url": "https://live.legitpro.co.in/ctvnakdplus/index.m3u8",
+          "logo": "https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540",
+          "tvg_id": "CTVNAKDPlus.in@SD",
           "is_online": true
         },
         {
@@ -3113,6 +3386,13 @@
           "is_online": true
         },
         {
+          "name": "Rupasi Bangla",
+          "url": "https://cdn.pishow.tv/ott/live/1039/master.m3u8",
+          "logo": "https://dtil.tmsimg.com/assets/s143733_ld_h15_aa.png?lock=720x540",
+          "tvg_id": "RupasiBangla.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Sangeet Bangla",
           "url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8",
           "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sangeet%20Bangla.png",
@@ -3131,6 +3411,13 @@
           "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png",
           "tvg_id": "SonyAath.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Star Jalsha HD",
+          "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
+          "logo": "https://i.imgur.com/IlufzR5.png",
+          "tvg_id": "StarJalsha.in@HD",
           "is_online": true
         },
         {
@@ -3179,10 +3466,10 @@
           "is_online": true
         },
         {
-          "name": "Pradesh24 Gujarati",
-          "url": "https://stream2.livebox.co.in/pradesh24hls/live.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Pradesh24_Gujarati.png",
-          "tvg_id": "Pradesh24Gujarati.in@SD",
+          "name": "Laxmi TV Gujarati",
+          "url": "http://27.124.71.27/Sun_Bangla/index.m3u8",
+          "logo": "https://i.imgur.com/8wLfkl9.jpg",
+          "tvg_id": "LaxmiTVGujarati.in@SD",
           "is_online": true
         },
         {
@@ -3202,7 +3489,7 @@
       ]
     },
     "Regional - Kannada": {
-      "count": 5,
+      "count": 7,
       "channels": [
         {
           "name": "Colors Kannada HD (1080i)",
@@ -3216,6 +3503,13 @@
           "url": "https://stream.ottlive.co.in/nkrtv/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png",
           "tvg_id": "NKRTVKannada.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Public TV",
+          "url": "https://cdn.pishow.tv/ott/live/439/master.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_TV/images/LOGO_HD/image.png",
+          "tvg_id": "PublicTV.in@SD",
           "is_online": true
         },
         {
@@ -3233,6 +3527,13 @@
           "is_online": true
         },
         {
+          "name": "TV5 Kannada",
+          "url": "https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8",
+          "logo": "https://dtil.tmsimg.com/assets/s144024_ld_h15_aa.png?lock=720x540",
+          "tvg_id": "TV5Kannada.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Zee Kannada HD",
           "url": "https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_KANNADA_HD/images/LOGO_HD/LOGO_HD_image.png",
@@ -3242,13 +3543,27 @@
       ]
     },
     "Regional - Malayalam": {
-      "count": 9,
+      "count": 12,
       "channels": [
         {
           "name": "Asianet HD",
           "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8",
           "logo": "https://i.imgur.com/Wv7MOzg.png",
           "tvg_id": "Asianet.in@HD",
+          "is_online": true
+        },
+        {
+          "name": "Harvest TV Keralam",
+          "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/index.m3u8",
+          "logo": "https://i.imgur.com/1DyPuIt.png",
+          "tvg_id": "HarvestTVKeralam.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "K7 Keralam Channel",
+          "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
+          "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HJ1d-xOsWKg7ZYyU7algdOhJspVrXQUvQnCxqKfsrw&s=10",
+          "tvg_id": "K7KeralamChannel.in@SD",
           "is_online": true
         },
         {
@@ -3266,6 +3581,13 @@
           "is_online": true
         },
         {
+          "name": "Kerala Today TV",
+          "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
+          "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
+          "tvg_id": "KeralaTodayTV.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Kerala Vision",
           "url": "https://cdn.pishow.tv/ott/live/243/master.m3u8",
           "logo": "https://i.imgur.com/SWNjyyp.png",
@@ -3274,7 +3596,7 @@
         },
         {
           "name": "Mazhavil Manorama",
-          "url": "https://cdn.pishow.tv/ott/live/1479/master.m3u8",
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8",
           "logo": "https://i.imgur.com/fjgzW20.png",
           "tvg_id": "MazhavilManorama.in@SD",
           "is_online": true
@@ -3310,7 +3632,7 @@
       ]
     },
     "Regional - Marathi": {
-      "count": 4,
+      "count": 5,
       "channels": [
         {
           "name": "Colors Marathi HD",
@@ -3324,6 +3646,13 @@
           "url": "https://cdn.pishow.tv/ott/live/1229/master.m3u8",
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANGEET_MARATHI/images/LOGO_HD/image.png",
           "tvg_id": "SangeetMarathi.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Shemaroo Marathi Bana",
+          "url": "https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_MARATHIBANA/images/LOGO_HD/image.png",
+          "tvg_id": "ShemarooMarathiBana.in@SD",
           "is_online": true
         },
         {
@@ -3343,7 +3672,7 @@
       ]
     },
     "Regional - Punjabi": {
-      "count": 19,
+      "count": 17,
       "channels": [
         {
           "name": "Chardikla Gurbaani TV",
@@ -3437,13 +3766,6 @@
           "is_online": true
         },
         {
-          "name": "Punjabi Beats HD",
-          "url": "https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8",
-          "logo": "https://i.imgur.com/1Za9gNQ.jpg",
-          "tvg_id": "PunjabiBeatsHD.in@HD",
-          "is_online": true
-        },
-        {
           "name": "Punjabi Hits",
           "url": "https://legitpro.co.in/punjabihits/punjabihits/index.m3u8",
           "logo": "https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png?lock=720x540",
@@ -3470,18 +3792,11 @@
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Wah_Punjabi.png",
           "tvg_id": "WahPunjabi.in@SD",
           "is_online": true
-        },
-        {
-          "name": "World Punjabi TV",
-          "url": "https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8",
-          "logo": "https://papaji.freetvindia.com/media/World_Punjabi_TV.png",
-          "tvg_id": "WorldPunjabiTV.in@SD",
-          "is_online": true
         }
       ]
     },
     "Regional - Tamil": {
-      "count": 14,
+      "count": 15,
       "channels": [
         {
           "name": "Colors Tamil HD",
@@ -3554,6 +3869,13 @@
           "is_online": true
         },
         {
+          "name": "Raj TV",
+          "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_TV/images/LOGO_HD/image.png",
+          "tvg_id": "RajTV.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Tamil Janam",
           "url": "https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png",
@@ -3584,7 +3906,7 @@
       ]
     },
     "Regional - Telugu": {
-      "count": 22,
+      "count": 21,
       "channels": [
         {
           "name": "6 TV Telugu",
@@ -3601,17 +3923,17 @@
           "is_online": true
         },
         {
-          "name": "ABN TV India",
-          "url": "https://mediaserver.abnvideos.com/streams/abntvindia.m3u8",
-          "logo": "https://i.imgur.com/VcZn60X.png",
-          "tvg_id": "ABNTVIndia.us@SD",
-          "is_online": true
-        },
-        {
           "name": "Chhaya Chitram Telugu",
           "url": "https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8",
           "logo": "https://papaji.freetvindia.com/media/channels/Chhaya_Chitram_Telugu.png",
           "tvg_id": "ChhayaChitramTelugu.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "ETV Andhra Pradesh",
+          "url": "https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8",
+          "logo": "https://i.imgur.com/pFNCRnf.png",
+          "tvg_id": "ETVAndhraPradesh.in@SD",
           "is_online": true
         },
         {
@@ -3732,18 +4054,11 @@
           "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png",
           "tvg_id": "WOWKidz.in@Telugu",
           "is_online": true
-        },
-        {
-          "name": "Zee Telugu HD",
-          "url": "https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8",
-          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TELUGU/images/LOGO_HD/LOGO_HD_image.png",
-          "tvg_id": "ZeeTelugu.in@HD",
-          "is_online": true
         }
       ]
     },
     "Religious": {
-      "count": 57,
+      "count": 61,
       "channels": [
         {
           "name": "Aadinath TV",
@@ -3757,13 +4072,6 @@
           "url": "https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8",
           "logo": "https://i.imgur.com/GlfrYs7.png",
           "tvg_id": "AaseervathamTV.in@SD",
-          "is_online": true
-        },
-        {
-          "name": "Adhyatm TV",
-          "url": "https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Adhyatam_TV.png",
-          "tvg_id": "AdhyatmTV.in@SD",
           "is_online": true
         },
         {
@@ -3781,15 +4089,8 @@
           "is_online": true
         },
         {
-          "name": "Anandpur Live",
-          "url": "https://mumt05.tangotv.in/87NeALx2ANANDPURLIVE/index.m3u8",
-          "logo": "https://papaji.freetvindia.com/media/Anandpur_Live.png",
-          "tvg_id": "AnandpurLive.in@HD",
-          "is_online": true
-        },
-        {
           "name": "Angel TV",
-          "url": "https://cdn.pishow.tv/ott/live/453/master.m3u8",
+          "url": "http://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8",
           "logo": "https://i.imgur.com/qKLEGU7.png",
           "tvg_id": "AngelTV.in@India",
           "is_online": true
@@ -3830,6 +4131,13 @@
           "is_online": true
         },
         {
+          "name": "Darshan 24",
+          "url": "https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Darshan_24.png",
+          "tvg_id": "Darshan24.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Dharm Sandesh",
           "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/aed713462c734923aac946a547265288/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Arihant_TV.png",
@@ -3837,17 +4145,17 @@
           "is_online": true
         },
         {
-          "name": "Dheeran TV",
-          "url": "https://live.we2live.in/dheerantv/dheerantv/playlist.m3u8",
-          "logo": "https://i.imgur.com/jSedjXf.png",
-          "tvg_id": "DheeranTV.in@SD",
-          "is_online": true
-        },
-        {
           "name": "Dukhnivaran Patiala Live",
           "url": "https://samitaorigin.tangotv.in/DUKHNIWARAN/SAMITAORIGIN/index.m3u8",
           "logo": "https://papaji.freetvindia.com/media/dukhniwaran.png",
           "tvg_id": "DukhnivaranPatialaLive.in@HD",
+          "is_online": true
+        },
+        {
+          "name": "Fateh TV",
+          "url": "https://stream.ottlive.co.in/fatehtv/index.m3u8",
+          "logo": "https://i.imgur.com/c4ItNkB.png",
+          "tvg_id": "FatehTV.in@SD",
           "is_online": true
         },
         {
@@ -3949,6 +4257,13 @@
           "is_online": true
         },
         {
+          "name": "Mahimai TV",
+          "url": "https://ktismaservers.in:3161/live/mahimaitvlive.m3u8",
+          "logo": "https://mahimaitv.com/images/mahimaitamil.png",
+          "tvg_id": "MahimaiTV.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Mahotsav TV",
           "url": "https://livetv.mahotsavtv.com/mahotsavtv/playout/index.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Mahotsav_TV.png",
@@ -3984,13 +4299,6 @@
           "is_online": true
         },
         {
-          "name": "Nanaksar Live",
-          "url": "https://mumt01.tangotv.in/O5aw8Zn3NANAKSARLIVE/index.m3u8",
-          "logo": "https://papaji.freetvindia.com/media/Nanasar_live.png",
-          "tvg_id": "NanaksarLive.in@SD",
-          "is_online": true
-        },
-        {
           "name": "Nijam TV",
           "url": "https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
@@ -4023,6 +4331,13 @@
           "url": "https://samitaorigin.tangotv.in/SAANGTV/SAMITAORIGIN/index.m3u8",
           "logo": "https://papaji.freetvindia.com/media/Saang_TV.png",
           "tvg_id": "Saang.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Sairam TV",
+          "url": "https://cdn.pishow.tv/ott/live/1611/master.m3u8",
+          "logo": "",
+          "tvg_id": "SairamTV.in@SD",
           "is_online": true
         },
         {
@@ -4065,6 +4380,20 @@
           "url": "http://sanatan.valamtv.in/hls/shree/bhattji.m3u8",
           "logo": "https://papaji.freetvindia.com/media/channels/shri_Sanatan_TV.png",
           "tvg_id": "ShreeSanatanTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Shri Shyam TV",
+          "url": "https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8",
+          "logo": "https://papaji.freetvindia.com/media/channels/Shri_Shyam.png",
+          "tvg_id": "ShriShyamTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Shubhsandesh TV",
+          "url": "https://cdn.pishow.tv/ott/live/457/master.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHUBHSANDESH_TV/images/LOGO_HD/image.png",
+          "tvg_id": "ShubhsandeshTV.in@SD",
           "is_online": true
         },
         {
@@ -4138,6 +4467,20 @@
           "is_online": true
         },
         {
+          "name": "Village TV",
+          "url": "https://live.villagetv.net/villagetv/hd/index.m3u8",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/VillageTV.png",
+          "tvg_id": "VillageTV.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "YuppTV Veda",
+          "url": "https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+          "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/cbjodg.png",
+          "tvg_id": "YuppTVVeda.in@SD",
+          "is_online": true
+        },
+        {
           "name": "Zainabia Channel",
           "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
           "logo": "",
@@ -4159,7 +4502,7 @@
       ]
     },
     "Sports": {
-      "count": 4,
+      "count": 5,
       "channels": [
         {
           "name": "DD Sports",
@@ -4187,6 +4530,13 @@
           "url": "https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Pickleball_Now.png",
           "tvg_id": "PickleballNow.in@SD",
+          "is_online": true
+        },
+        {
+          "name": "Star Sports Khel",
+          "url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
+          "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png",
+          "tvg_id": "StarSportsKhel.in@SD",
           "is_online": true
         }
       ]
